@@ -729,5 +729,31 @@
     "source": "preset",
     "result": "1 survivor at time's up",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-11-29",
+    "format": "color_race",
+    "hook": "Lisa, Trump or 4 more? Pick 👇",
+    "palette": [
+      "#FFD24D",
+      "#C77DFF",
+      "#7CFF4D",
+      "#4DD2FF",
+      "#FF4D6D",
+      "#FF9F1C"
+    ],
+    "melody": "canon_in_d",
+    "seed": 848380953,
+    "source": "preset+famous",
+    "result": "trump wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Lisa",
+      "Donald Trump",
+      "LeBron James",
+      "Jimin",
+      "Neymar",
+      "Erling Haaland"
+    ]
   }
 ]
