@@ -755,5 +755,23 @@
       "Neymar",
       "Erling Haaland"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "format": "zombie_outbreak",
+    "hook": "2 zombies vs 91 humans. Bet?",
+    "palette": [
+      "#FF6B35",
+      "#FEE440",
+      "#00F5D4",
+      "#00BBF9",
+      "#9B5DE5",
+      "#F15BB5"
+    ],
+    "melody": "fur_elise",
+    "seed": 642565675,
+    "source": "preset",
+    "result": "humanity lost in 26.3s",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
