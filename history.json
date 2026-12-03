@@ -791,5 +791,29 @@
     "source": "preset",
     "result": "escaped in 15.5s (deadline 20s)",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-03",
+    "format": "color_race",
+    "hook": "Musk vs Swift vs Reeves vs Zendaya. Pick one 👇",
+    "palette": [
+      "#FF595E",
+      "#6A4C93",
+      "#FFCA3A",
+      "#FF924C",
+      "#8AC926",
+      "#1982C4"
+    ],
+    "melody": "frere_jacques",
+    "seed": 374145546,
+    "source": "preset+famous",
+    "result": "reeves wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Elon Musk",
+      "Taylor Swift",
+      "Keanu Reeves",
+      "Zendaya"
+    ]
   }
 ]
