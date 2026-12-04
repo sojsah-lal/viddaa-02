@@ -815,5 +815,23 @@
       "Keanu Reeves",
       "Zendaya"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "format": "escape_rings",
+    "hook": "Will it escape in 15 seconds?",
+    "palette": [
+      "#7209B7",
+      "#FFD60A",
+      "#06D6A0",
+      "#F72585",
+      "#4CC9F0",
+      "#FF8500"
+    ],
+    "melody": "twinkle",
+    "seed": 453230975,
+    "source": "preset",
+    "result": "escaped in 13.3s (deadline 15s)",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
