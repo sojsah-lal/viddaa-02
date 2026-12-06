@@ -851,5 +851,31 @@
     "source": "preset",
     "result": "humanity lost in 30.8s",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "color_race",
+    "hook": "Trump, Rosé or 4 more? Pick 👇",
+    "palette": [
+      "#8AC926",
+      "#FF924C",
+      "#FF595E",
+      "#1982C4",
+      "#FFCA3A",
+      "#6A4C93"
+    ],
+    "melody": "mountain_king",
+    "seed": 115918418,
+    "source": "preset+famous",
+    "result": "alcaraz wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Donald Trump",
+      "Rosé",
+      "Kai Cenat",
+      "Carlos Alcaraz",
+      "Cristiano Ronaldo",
+      "Tom Cruise"
+    ]
   }
 ]
