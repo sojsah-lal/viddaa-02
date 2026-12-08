@@ -877,5 +877,23 @@
       "Cristiano Ronaldo",
       "Tom Cruise"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "format": "escape_rings",
+    "hook": "15 seconds on the clock. Will it make it?",
+    "palette": [
+      "#FFD24D",
+      "#7CFF4D",
+      "#FF9F1C",
+      "#C77DFF",
+      "#FF4D6D",
+      "#4DD2FF"
+    ],
+    "melody": "frere_jacques",
+    "seed": 172049952,
+    "source": "preset",
+    "result": "escaped in 12.6s (deadline 15s)",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
