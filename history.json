@@ -895,5 +895,29 @@
     "source": "preset",
     "result": "escaped in 12.6s (deadline 15s)",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-09",
+    "format": "color_race",
+    "hook": "Jisoo vs Lisa vs Musk vs Haaland. Pick one 👇",
+    "palette": [
+      "#7CFF4D",
+      "#FF9F1C",
+      "#FFD24D",
+      "#4DD2FF",
+      "#C77DFF",
+      "#FF4D6D"
+    ],
+    "melody": "twinkle",
+    "seed": 536606816,
+    "source": "preset+famous",
+    "result": "jisoo wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Jisoo",
+      "Lisa",
+      "Elon Musk",
+      "Erling Haaland"
+    ]
   }
 ]
