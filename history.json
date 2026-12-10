@@ -919,5 +919,23 @@
       "Elon Musk",
       "Erling Haaland"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "format": "escape_rings",
+    "hook": "11 rings. 25 seconds. Can it escape?",
+    "palette": [
+      "#8AC926",
+      "#6A4C93",
+      "#FFCA3A",
+      "#1982C4",
+      "#FF595E",
+      "#FF924C"
+    ],
+    "melody": "canon_in_d",
+    "seed": 377154909,
+    "source": "preset",
+    "result": "missed the 25s deadline, 1 ring left",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
