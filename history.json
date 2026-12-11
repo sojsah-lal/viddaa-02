@@ -937,5 +937,30 @@
     "source": "preset",
     "result": "missed the 25s deadline, 1 ring left",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "color_race",
+    "hook": "Messi, Rosé or 3 more? Pick 👇",
+    "palette": [
+      "#4CC9F0",
+      "#F72585",
+      "#06D6A0",
+      "#7209B7",
+      "#FF8500",
+      "#FFD60A"
+    ],
+    "melody": "ode_to_joy",
+    "seed": 1596471487,
+    "source": "preset+famous",
+    "result": "trump wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Lionel Messi",
+      "Rosé",
+      "Donald Trump",
+      "Billie Eillish",
+      "Barack Obama"
+    ]
   }
 ]
