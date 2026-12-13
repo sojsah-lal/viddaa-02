@@ -980,5 +980,23 @@
     "source": "preset",
     "result": "escaped in 12.4s (deadline 15s)",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "zombie_outbreak",
+    "hook": "1 zombies vs 150 humans. Bet?",
+    "palette": [
+      "#FFD60A",
+      "#7209B7",
+      "#06D6A0",
+      "#F72585",
+      "#FF8500",
+      "#4CC9F0"
+    ],
+    "melody": "frere_jacques",
+    "seed": 248876604,
+    "source": "preset",
+    "result": "humanity lost in 29.1s",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
