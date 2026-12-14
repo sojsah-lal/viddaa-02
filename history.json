@@ -998,5 +998,23 @@
     "source": "preset",
     "result": "humanity lost in 29.1s",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-14",
+    "format": "escape_rings",
+    "hook": "Yes or no: out in 15 seconds? 👇",
+    "palette": [
+      "#E63946",
+      "#80ED99",
+      "#FFBE0B",
+      "#2EC4B6",
+      "#B5179E",
+      "#3A86FF"
+    ],
+    "melody": "fur_elise",
+    "seed": 1757049069,
+    "source": "preset",
+    "result": "missed the 15s deadline, 1 ring left",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
