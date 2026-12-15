@@ -1016,5 +1016,29 @@
     "source": "preset",
     "result": "missed the 15s deadline, 1 ring left",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-15",
+    "format": "color_race",
+    "hook": "Trump vs Eillish vs Swift vs Kook. Pick one 👇",
+    "palette": [
+      "#FFD60A",
+      "#06D6A0",
+      "#FF8500",
+      "#7209B7",
+      "#F72585",
+      "#4CC9F0"
+    ],
+    "melody": "twinkle",
+    "seed": 2006366934,
+    "source": "preset+famous",
+    "result": "kook wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Donald Trump",
+      "Billie Eillish",
+      "Taylor Swift",
+      "Jung Kook"
+    ]
   }
 ]
