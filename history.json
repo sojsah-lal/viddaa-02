@@ -1040,5 +1040,23 @@
       "Taylor Swift",
       "Jung Kook"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "format": "zombie_outbreak",
+    "hook": "How long can 98 humans last?",
+    "palette": [
+      "#80ED99",
+      "#FFBE0B",
+      "#B5179E",
+      "#2EC4B6",
+      "#E63946",
+      "#3A86FF"
+    ],
+    "melody": "ode_to_joy",
+    "seed": 1117984701,
+    "source": "preset",
+    "result": "humans win, 86 survivors",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
