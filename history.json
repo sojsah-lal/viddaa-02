@@ -1058,5 +1058,29 @@
     "source": "preset",
     "result": "humans win, 86 survivors",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-17",
+    "format": "color_race",
+    "hook": "Jisoo vs Reeves vs Júnior vs Ronaldo. Pick one 👇",
+    "palette": [
+      "#FF6B35",
+      "#FEE440",
+      "#00F5D4",
+      "#F15BB5",
+      "#9B5DE5",
+      "#00BBF9"
+    ],
+    "melody": "canon_in_d",
+    "seed": 986111875,
+    "source": "preset+famous",
+    "result": "reeves wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Jisoo",
+      "Keanu Reeves",
+      "Vinícius Júnior",
+      "Cristiano Ronaldo"
+    ]
   }
 ]
