@@ -1082,5 +1082,23 @@
       "Vinícius Júnior",
       "Cristiano Ronaldo"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "format": "zombie_outbreak",
+    "hook": "4 zombies vs 84 humans. Bet?",
+    "palette": [
+      "#FF9F1C",
+      "#FF4D6D",
+      "#7CFF4D",
+      "#4DD2FF",
+      "#FFD24D",
+      "#C77DFF"
+    ],
+    "melody": "fur_elise",
+    "seed": 1007631000,
+    "source": "preset",
+    "result": "humans win, 67 survivors",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
