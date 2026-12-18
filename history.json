@@ -1100,5 +1100,30 @@
     "source": "preset",
     "result": "humans win, 67 survivors",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-18",
+    "format": "color_race",
+    "hook": "Rihanna, Bunny or 3 more? Pick 👇",
+    "palette": [
+      "#B5179E",
+      "#80ED99",
+      "#2EC4B6",
+      "#3A86FF",
+      "#FFBE0B",
+      "#E63946"
+    ],
+    "melody": "twinkle",
+    "seed": 969791592,
+    "source": "preset+famous",
+    "result": "james wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Rihanna",
+      "Bad Bunny",
+      "LeBron James",
+      "Donald Trump",
+      "Neymar"
+    ]
   }
 ]
