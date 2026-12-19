@@ -1125,5 +1125,23 @@
       "Donald Trump",
       "Neymar"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "format": "escape_rings",
+    "hook": "15 seconds on the clock. Will it make it?",
+    "palette": [
+      "#B5179E",
+      "#3A86FF",
+      "#2EC4B6",
+      "#80ED99",
+      "#E63946",
+      "#FFBE0B"
+    ],
+    "melody": "mountain_king",
+    "seed": 722465288,
+    "source": "preset",
+    "result": "escaped in 13.2s (deadline 15s)",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
