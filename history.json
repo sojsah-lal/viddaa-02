@@ -1143,5 +1143,23 @@
     "source": "preset",
     "result": "escaped in 13.2s (deadline 15s)",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-20",
+    "format": "zombie_outbreak",
+    "hook": "Humans or zombies? Pick a side 👇",
+    "palette": [
+      "#06D6A0",
+      "#FF8500",
+      "#7209B7",
+      "#F72585",
+      "#FFD60A",
+      "#4CC9F0"
+    ],
+    "melody": "frere_jacques",
+    "seed": 1862097173,
+    "source": "preset",
+    "result": "humanity lost in 28.4s",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
