@@ -1161,5 +1161,30 @@
     "source": "preset",
     "result": "humanity lost in 28.4s",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-22",
+    "format": "color_race",
+    "hook": "Jisoo, Cenat or 3 more? Pick 👇",
+    "palette": [
+      "#80ED99",
+      "#FFBE0B",
+      "#3A86FF",
+      "#2EC4B6",
+      "#E63946",
+      "#B5179E"
+    ],
+    "melody": "canon_in_d",
+    "seed": 180514284,
+    "source": "preset+famous",
+    "result": "reeves wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Jisoo",
+      "Kai Cenat",
+      "Keanu Reeves",
+      "Cristiano Ronaldo",
+      "Erling Haaland"
+    ]
   }
 ]
