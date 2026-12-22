@@ -1186,5 +1186,23 @@
       "Cristiano Ronaldo",
       "Erling Haaland"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "format": "escape_rings",
+    "hook": "Bet it can't escape in 30 seconds",
+    "palette": [
+      "#2EC4B6",
+      "#E63946",
+      "#3A86FF",
+      "#80ED99",
+      "#FFBE0B",
+      "#B5179E"
+    ],
+    "melody": "twinkle",
+    "seed": 998547700,
+    "source": "preset",
+    "result": "escaped in 25.5s (deadline 30s)",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
