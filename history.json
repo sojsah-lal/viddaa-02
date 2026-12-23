@@ -1,24 +1,6 @@
 [
   {
     "date": "2026-10-30",
-    "format": "escape_rings",
-    "hook": "Bet it can't escape all 9 rings",
-    "palette": [
-      "#7CFF4D",
-      "#FF9F1C",
-      "#FF4D6D",
-      "#C77DFF",
-      "#4DD2FF",
-      "#FFD24D"
-    ],
-    "melody": "ode_to_joy",
-    "seed": 1839091768,
-    "source": "preset",
-    "result": "escaped in 15.7s",
-    "publish": "not-requested"
-  },
-  {
-    "date": "2026-10-30",
     "format": "color_race",
     "hook": "Comment your color before it ends!",
     "palette": [
@@ -1204,5 +1186,30 @@
     "source": "preset",
     "result": "escaped in 25.5s (deadline 30s)",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-24",
+    "format": "color_race",
+    "hook": "IShowSpeed, Neymar or 3 more? Pick 👇",
+    "palette": [
+      "#4DD2FF",
+      "#7CFF4D",
+      "#FF4D6D",
+      "#FFD24D",
+      "#FF9F1C",
+      "#C77DFF"
+    ],
+    "melody": "ode_to_joy",
+    "seed": 1590324702,
+    "source": "preset+famous",
+    "result": "ishowspeed wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "IShowSpeed",
+      "Neymar",
+      "Elon Musk",
+      "Donald Trump",
+      "Ariana Grande"
+    ]
   }
 ]
