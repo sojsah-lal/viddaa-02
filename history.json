@@ -1,24 +1,6 @@
 [
   {
     "date": "2026-10-30",
-    "format": "color_race",
-    "hook": "Comment your color before it ends!",
-    "palette": [
-      "#80ED99",
-      "#E63946",
-      "#3A86FF",
-      "#B5179E",
-      "#FFBE0B",
-      "#2EC4B6"
-    ],
-    "melody": "canon_in_d",
-    "seed": 1874123335,
-    "source": "preset",
-    "result": "green wins",
-    "publish": "SEND_TO_USER_INBOX"
-  },
-  {
-    "date": "2026-10-30",
     "format": "escape_rings",
     "hook": "Bet it can't escape all 11 rings",
     "palette": [
@@ -1211,5 +1193,23 @@
       "Donald Trump",
       "Ariana Grande"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "format": "zombie_outbreak",
+    "hook": "Will anyone survive the outbreak?",
+    "palette": [
+      "#80ED99",
+      "#B5179E",
+      "#E63946",
+      "#2EC4B6",
+      "#FFBE0B",
+      "#3A86FF"
+    ],
+    "melody": "mountain_king",
+    "seed": 61924314,
+    "source": "preset",
+    "result": "humanity lost in 21.7s",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
