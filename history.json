@@ -1,24 +1,6 @@
 [
   {
     "date": "2026-10-30",
-    "format": "escape_rings",
-    "hook": "Bet it can't escape all 11 rings",
-    "palette": [
-      "#C77DFF",
-      "#7CFF4D",
-      "#FF9F1C",
-      "#FFD24D",
-      "#4DD2FF",
-      "#FF4D6D"
-    ],
-    "melody": "mountain_king",
-    "seed": 1660408833,
-    "source": "preset",
-    "result": "escaped in 27.9s",
-    "publish": "SEND_TO_USER_INBOX"
-  },
-  {
-    "date": "2026-10-30",
     "format": "color_race",
     "hook": "Your color vs the rest. Pick fast!",
     "palette": [
@@ -1211,5 +1193,30 @@
     "source": "preset",
     "result": "humanity lost in 21.7s",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2026-12-26",
+    "format": "color_race",
+    "hook": "Ronaldo, Eillish or 3 more? Pick 👇",
+    "palette": [
+      "#06D6A0",
+      "#FF8500",
+      "#F72585",
+      "#7209B7",
+      "#FFD60A",
+      "#4CC9F0"
+    ],
+    "melody": "fur_elise",
+    "seed": 1689584150,
+    "source": "preset+famous",
+    "result": "ronaldo wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Cristiano Ronaldo",
+      "Billie Eillish",
+      "Ed Sheeran",
+      "Tom Holland",
+      "Kylian Mbappé"
+    ]
   }
 ]
