@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "format": "color_race",
-    "hook": "Your color vs the rest. Pick fast!",
-    "palette": [
-      "#FF924C",
-      "#1982C4",
-      "#FF595E",
-      "#6A4C93",
-      "#FFCA3A",
-      "#8AC926"
-    ],
-    "melody": "twinkle",
-    "seed": 2113004561,
-    "source": "preset",
-    "result": "blue wins",
-    "publish": "SEND_TO_USER_INBOX"
-  },
-  {
     "date": "2026-10-31",
     "format": "escape_rings",
     "hook": "13 rings. One ball. Can it escape?",
@@ -1218,5 +1200,23 @@
       "Tom Holland",
       "Kylian Mbappé"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "format": "zombie_outbreak",
+    "hook": "One bite and it spreads. Survivors?",
+    "palette": [
+      "#FFCA3A",
+      "#1982C4",
+      "#FF595E",
+      "#6A4C93",
+      "#8AC926",
+      "#FF924C"
+    ],
+    "melody": "frere_jacques",
+    "seed": 1440769072,
+    "source": "preset",
+    "result": "humanity lost in 21.8s",
+    "publish": "failed: Expecting value: line 1 column 1 (char 0)"
   }
 ]
