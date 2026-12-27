@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "format": "escape_rings",
-    "hook": "13 rings. One ball. Can it escape?",
-    "palette": [
-      "#E63946",
-      "#80ED99",
-      "#2EC4B6",
-      "#FFBE0B",
-      "#B5179E",
-      "#3A86FF"
-    ],
-    "melody": "fur_elise",
-    "seed": 1099215524,
-    "source": "preset",
-    "result": "escaped in 20.2s",
-    "publish": "SEND_TO_USER_INBOX"
-  },
-  {
     "date": "2026-11-01",
     "format": "color_race",
     "hook": "Zendaya, Ronaldo or 2 more? Pick 👇",
@@ -1218,5 +1200,23 @@
     "source": "preset",
     "result": "humanity lost in 21.8s",
     "publish": "failed: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "date": "2026-12-28",
+    "format": "escape_rings",
+    "hook": "Will it escape in 25 seconds?",
+    "palette": [
+      "#1982C4",
+      "#FF595E",
+      "#FFCA3A",
+      "#FF924C",
+      "#6A4C93",
+      "#8AC926"
+    ],
+    "melody": "ode_to_joy",
+    "seed": 755176832,
+    "source": "preset",
+    "result": "escaped in 23.4s (deadline 25s)",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
