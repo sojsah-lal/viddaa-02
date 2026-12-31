@@ -1,24 +1,6 @@
 [
   {
     "date": "2026-11-01",
-    "format": "zombie_outbreak",
-    "hook": "Humans or zombies? Pick a side 👇",
-    "palette": [
-      "#6A4C93",
-      "#FFCA3A",
-      "#1982C4",
-      "#FF595E",
-      "#8AC926",
-      "#FF924C"
-    ],
-    "melody": "mountain_king",
-    "seed": 1234081156,
-    "source": "preset",
-    "result": "humanity lost in 31.2s",
-    "publish": "SEND_TO_USER_INBOX"
-  },
-  {
-    "date": "2026-11-01",
     "format": "escape_rings",
     "hook": "10 rings. 25 seconds. Can it escape?",
     "palette": [
@@ -1219,5 +1201,31 @@
     "source": "preset",
     "result": "26 survivors at time's up",
     "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2027-01-01",
+    "format": "color_race",
+    "hook": "Júnior, Jisoo or 4 more? Pick 👇",
+    "palette": [
+      "#FFD60A",
+      "#F72585",
+      "#06D6A0",
+      "#7209B7",
+      "#4CC9F0",
+      "#FF8500"
+    ],
+    "melody": "twinkle",
+    "seed": 1830253208,
+    "source": "preset+famous",
+    "result": "ishowspeed wins",
+    "publish": "SEND_TO_USER_INBOX",
+    "players": [
+      "Vinícius Júnior",
+      "Jisoo",
+      "IShowSpeed",
+      "Erling Haaland",
+      "Kai Cenat",
+      "Kylian Mbappé"
+    ]
   }
 ]
