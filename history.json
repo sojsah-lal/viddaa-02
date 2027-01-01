@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-11-01",
-    "format": "escape_rings",
-    "hook": "10 rings. 25 seconds. Can it escape?",
-    "palette": [
-      "#1982C4",
-      "#6A4C93",
-      "#FF924C",
-      "#FF595E",
-      "#FFCA3A",
-      "#8AC926"
-    ],
-    "melody": "frere_jacques",
-    "seed": 41415850,
-    "source": "preset",
-    "result": "missed the 25s deadline, 2 rings left",
-    "publish": "SEND_TO_USER_INBOX"
-  },
-  {
     "date": "2026-11-02",
     "format": "zombie_outbreak",
     "hook": "How long can 150 humans last?",
@@ -1227,5 +1209,23 @@
       "Kai Cenat",
       "Kylian Mbappé"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "format": "escape_rings",
+    "hook": "Bet it can't escape in 15 seconds",
+    "palette": [
+      "#2EC4B6",
+      "#FFBE0B",
+      "#3A86FF",
+      "#B5179E",
+      "#E63946",
+      "#80ED99"
+    ],
+    "melody": "canon_in_d",
+    "seed": 529889207,
+    "source": "preset",
+    "result": "missed the 15s deadline, 1 ring left",
+    "publish": "SEND_TO_USER_INBOX"
   }
 ]
