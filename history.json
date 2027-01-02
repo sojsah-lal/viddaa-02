@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "format": "zombie_outbreak",
-    "hook": "How long can 150 humans last?",
-    "palette": [
-      "#2EC4B6",
-      "#FFBE0B",
-      "#B5179E",
-      "#E63946",
-      "#3A86FF",
-      "#80ED99"
-    ],
-    "melody": "canon_in_d",
-    "seed": 2069398634,
-    "source": "preset",
-    "result": "humans win, 135 survivors",
-    "publish": "SEND_TO_USER_INBOX"
-  },
-  {
     "date": "2026-11-03",
     "format": "color_race",
     "hook": "Mbappé, Rihanna or 4 more? Pick 👇",
@@ -1226,6 +1208,24 @@
     "seed": 529889207,
     "source": "preset",
     "result": "missed the 15s deadline, 1 ring left",
+    "publish": "SEND_TO_USER_INBOX"
+  },
+  {
+    "date": "2027-01-03",
+    "format": "zombie_outbreak",
+    "hook": "How long can 81 humans last?",
+    "palette": [
+      "#C77DFF",
+      "#FF9F1C",
+      "#7CFF4D",
+      "#4DD2FF",
+      "#FF4D6D",
+      "#FFD24D"
+    ],
+    "melody": "mountain_king",
+    "seed": 227525665,
+    "source": "preset",
+    "result": "humanity lost in 27.5s",
     "publish": "SEND_TO_USER_INBOX"
   }
 ]
